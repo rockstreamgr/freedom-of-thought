@@ -87,7 +87,8 @@ export const de: PartialDictionary = {
     of: "von",
     previous: "Vorherige Folie",
     next: "Nächste Folie",
-    fullSize: "Folie in voller Größe öffnen",
+    fullSize: "Folie im Vollbild öffnen",
+    close: "Folienansicht schließen",
     allSlides: "Alle Folien",
     audioText:
       "Ein 22-minütiges Gespräch zwischen zwei KI-generierten Stimmen, mit NotebookLM aus unserer Präsentation erstellt.",

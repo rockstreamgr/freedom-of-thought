@@ -87,7 +87,8 @@ export const fr: PartialDictionary = {
     of: "sur",
     previous: "Diapositive précédente",
     next: "Diapositive suivante",
-    fullSize: "Ouvrir la diapositive en grand",
+    fullSize: "Ouvrir la diapositive en plein écran",
+    close: "Fermer la visionneuse de diapositives",
     allSlides: "Toutes les diapositives",
     audioText:
       "Une conversation de 22 minutes entre deux voix générées par IA, créée avec NotebookLM à partir de notre présentation.",

@@ -87,7 +87,8 @@ export const en = {
     of: "of",
     previous: "Previous slide",
     next: "Next slide",
-    fullSize: "Open slide at full size",
+    fullSize: "Open slide in fullscreen viewer",
+    close: "Close slide viewer",
     allSlides: "All slides",
     audioTitle: "How the Sakharov Prize Shields Dissidents",
     audioText:
