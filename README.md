@@ -1,29 +1,34 @@
-# Welcome to your Lovable project
+# Sakharov Prize: Freedom of Thought
 
-This project was built with [Lovable](https://lovable.dev).
+An EPAS (European Parliament Ambassador School) project by the 10th High School of Thessaloniki, in English, French, German and Greek.
 
-## Build with Lovable
-
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Run it
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
+bun run test
 ```
 
-## Built with
+`npm install` and `npm run dev` work too.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Deploy on Vercel
+
+Import the repository in Vercel and keep the default settings. The build detects Vercel and writes its output in Vercel's format. No environment variables are needed.
+
+## Where things are
+
+| What | Where |
+| --- | --- |
+| Texts, one file per language | `src/i18n/` |
+| Timeline dates, quiz answers, sources, file paths | `src/content/` |
+| Page sections | `src/components/site/` |
+| Photos, slides, presentations, audio, transcript | `public/media/` |
+| Fonts | `public/fonts/` |
+
+To replace a presentation or the audio, overwrite the file under `public/media/` and update `src/content/media.ts`.
+The site copies of the NotebookLM deck and the audio are compressed for the web, because Git accepts files up to 10 MB here.
+
+## Rights
+
+Photo credits and licences are in `src/content/photos.ts` and in the site footer. Source Serif 4 and Source Sans 3 are licensed under the SIL Open Font License 1.1. This is a student project, not an official European Parliament website.

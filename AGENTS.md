@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Text lives in `src/i18n/<lang>.ts`; `en.ts` defines the shape and is the fallback. Why: one place per language, and the tests catch missing translations.
+- Order, dates, answers and file paths live in `src/content/`, keyed by the same ids as the text. Why: facts are not repeated per language.
+- Language, media tab and timeline filter are URL search params on `/`. Why: every view can be shared and is server-rendered in the right language.
+- Photos, slides, audio and fonts are plain files in `public/`, not Lovable assets. Why: the exported repo must deploy on Vercel unchanged.
+- Page sections are components in `src/components/site/`.
